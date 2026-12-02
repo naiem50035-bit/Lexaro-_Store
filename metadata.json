@@ -1,0 +1,6 @@
+{
+  "name": "Kora Goods",
+  "description": "Simple everyday essentials for home, desk, and daily carry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
